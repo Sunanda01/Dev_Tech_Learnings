@@ -297,6 +297,7 @@ curl http://localhost:8080
 
 curl -I http://localhost:8080
 # Check HTTP response headers.
+#  -I -> fetch headers only.
 
 curl -O <URL>
 # Download a file from a URL.
@@ -427,3 +428,18 @@ docker exec -it <container> <command>
 # ============================================================
 # END OF LINUX COMMAND NOTES
 # ============================================================
+
+# Check for error in logs and save it to a file:
+cat app.log | grep -i "error" > error.log
+
+# Count the number of errors in the log file:
+cat app.log | grep -i "error" | wc -l
+# other option:
+# -w: count whole words
+# -c: count bytes
+# -m: count characters
+# -L: find longest line length
+
+#  To see difference in two files:
+diff file1.txt file2.txt
+
