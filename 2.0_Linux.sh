@@ -443,3 +443,27 @@ cat app.log | grep -i "error" | wc -l
 #  To see difference in two files:
 diff file1.txt file2.txt
 
+# FHS (Filesystem Hierarchy Standard) is a standard that defines how Linux organizes its files and directories.
+# It specifies what each top-level directory (/) is used for and where different types of files should be stored.
+# Think of it as a predefined folder structure followed by Linux distributions.
+# Standard Linux top-level directories
+
+# /	Root directory. Parent of all directories in Linux.
+# /bin	= Essential user commands such as ls, cp, cat.
+# /sbin	= Essential system administration commands.
+# /boot	= Files required to boot Linux, including the kernel.
+# /dev	= Device files representing hardware and devices.
+# /etc	= System-wide configuration files.
+# /home	= Personal directories of regular users.
+# /root	= Home directory of the root (administrator) user.
+# /lib	= Essential shared libraries and kernel modules.
+# /media = Mount points for removable media such as USB drives.
+# /mnt	= Temporary mount points for filesystems.
+# /opt	= Optional or third-party application software.
+# /proc	= Virtual filesystem containing process and kernel information.
+# /sys	= Virtual filesystem exposing kernel and device information.
+# /run	= Runtime data for processes since the last boot.
+# /srv	= Data served by system services, such as web or FTP data.
+# /tmp	= Temporary files.
+# /usr	= User applications, utilities, libraries and documentation.
+# /var	= Variable data such as logs, caches and application data.
